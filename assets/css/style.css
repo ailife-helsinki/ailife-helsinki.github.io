@@ -735,3 +735,7 @@ body { background: var(--paper-warm); }
 .arc-speaker { display: flex; flex-direction: column; gap: 8px; }
 .arc-person { display: flex; align-items: center; gap: 12px; }
 .arc-photo { width: 52px; height: 52px; flex: none; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--white), 0 0 0 4px var(--uh-blue); }
+
+/* Multi-paragraph abstracts */
+.abstract-text p { margin: 0 0 .8em; }
+.abstract-text p:last-child { margin-bottom: 0; }

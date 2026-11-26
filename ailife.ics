@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-10-27@ailife.helsinki
-DTSTAMP:20261106T143952Z
+DTSTAMP:20261126T190842Z
 DTSTART;TZID=Europe/Helsinki:20261027T130000
 DTEND;TZID=Europe/Helsinki:20261027T140000
 SUMMARY:AiLIFE: Olli Kallioniemi — Towards AI-Native Molecular Medicine
@@ -37,7 +37,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24@ailife.helsinki
-DTSTAMP:20261106T143952Z
+DTSTAMP:20261126T190842Z
 DTSTART;TZID=Europe/Helsinki:20261124T130000
 DTEND;TZID=Europe/Helsinki:20261124T140000
 SUMMARY:AiLIFE: Esa Pitkänen — AI Agents for Life Sciences: From Ad Ho
@@ -60,18 +60,36 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15@ailife.helsinki
-DTSTAMP:20261106T143952Z
-DTSTART;TZID=Europe/Helsinki:20261215T140000
-DTEND;TZID=Europe/Helsinki:20261215T150000
-SUMMARY:AiLIFE: Laura Ruotsalainen
+DTSTAMP:20261126T190842Z
+DTSTART;TZID=Europe/Helsinki:20261215T130000
+DTEND;TZID=Europe/Helsinki:20261215T140000
+SUMMARY:AiLIFE: Laura Ruotsalainen — Machine Learning and Sustainabilit
+ y: From Sustainable AI to AI for Sustainability
 LOCATION:Biocenter 3\, Seminar rooms 3401 & 3402\, Viikinkaari 1\, 00790 
  Helsinki
-DESCRIPTION:AiLIFE: Accelerating Life Sciences with AI and Agents
+DESCRIPTION:AiLIFE: Accelerating Life Sciences with AI and Agents\n\nAI h
+ as considerable potential to accelerate scientific discovery and address
+  complex sustainability challenges. At the same time\, the increasing co
+ mputational demands of AI raise questions about the environmental sustai
+ nability of its development and use. In this talk\, I will explore the r
+ elationship between machine learning and sustainability from two complem
+ entary perspectives\, drawing on research conducted in my research group
+  at the University of Helsinki.\n\nI will present our research on the en
+ vironmental footprint of training machine learning\, demonstrating how m
+ ethodological choices and computational infrastructure influence energy 
+ consumption and carbon emissions. I will also discuss our development of
+  machine learning methods for learning representations from complex spat
+ iotemporal data\, quantifying uncertainty\, and making decisions in dyna
+ mic environments with multiple\, potentially conflicting objectives. The
+  central message of the talk is that maximising the scientific and socie
+ tal benefits of AI requires not only computational resources and data\, 
+ but also the development and selection of machine learning methods that 
+ address the specific characteristics of the scientific problem.
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26@ailife.helsinki
-DTSTAMP:20261106T143952Z
+DTSTAMP:20261126T190842Z
 DTSTART;TZID=Europe/Helsinki:20270126T130000
 DTEND;TZID=Europe/Helsinki:20270126T140000
 SUMMARY:AiLIFE: Speaker TBA
@@ -81,7 +99,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23@ailife.helsinki
-DTSTAMP:20261106T143952Z
+DTSTAMP:20261126T190842Z
 DTSTART;TZID=Europe/Helsinki:20270223T130000
 DTEND;TZID=Europe/Helsinki:20270223T140000
 SUMMARY:AiLIFE: Speaker TBA
@@ -91,7 +109,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-23@ailife.helsinki
-DTSTAMP:20261106T143952Z
+DTSTAMP:20261126T190842Z
 DTSTART;TZID=Europe/Helsinki:20270323T130000
 DTEND;TZID=Europe/Helsinki:20270323T140000
 SUMMARY:AiLIFE: Speaker TBA
@@ -101,7 +119,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-13@ailife.helsinki
-DTSTAMP:20261106T143952Z
+DTSTAMP:20261126T190842Z
 DTSTART;TZID=Europe/Helsinki:20270413T130000
 DTEND;TZID=Europe/Helsinki:20270413T140000
 SUMMARY:AiLIFE: Speaker TBA
@@ -111,7 +129,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-11@ailife.helsinki
-DTSTAMP:20261106T143952Z
+DTSTAMP:20261126T190842Z
 DTSTART;TZID=Europe/Helsinki:20270511T130000
 DTEND;TZID=Europe/Helsinki:20270511T140000
 SUMMARY:AiLIFE: Speaker TBA
@@ -121,7 +139,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-08@ailife.helsinki
-DTSTAMP:20261106T143952Z
+DTSTAMP:20261126T190842Z
 DTSTART;TZID=Europe/Helsinki:20270608T130000
 DTEND;TZID=Europe/Helsinki:20270608T140000
 SUMMARY:AiLIFE: Speaker TBA

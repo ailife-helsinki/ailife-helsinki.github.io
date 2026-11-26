@@ -130,14 +130,14 @@ AILIFE.seminars = [
   {
     id: "2026-12-15",
     date: "2026-12-15",
-    start: "14:00",
-    end: "15:00",
+    start: "13:00",
+    end: "14:00",
     status: "confirmed",
     speakers: [
       { name: "Laura Ruotsalainen", affiliation: "Department of Computer Science, University of Helsinki", url: "https://researchportal.helsinki.fi/fi/persons/laura-ruotsalainen/", photo: "assets/img/people/laura-ruotsalainen.jpg" },
     ],
-    title: "TBA",
-    abstract: "",
+    title: "Machine Learning and Sustainability: From Sustainable AI to AI for Sustainability",
+    abstract: "<p>AI has considerable potential to accelerate scientific discovery and address complex sustainability challenges. At the same time, the increasing computational demands of AI raise questions about the environmental sustainability of its development and use. In this talk, I will explore the relationship between machine learning and sustainability from two complementary perspectives, drawing on research conducted in my research group at the University of Helsinki.</p><p>I will present our research on the environmental footprint of training machine learning, demonstrating how methodological choices and computational infrastructure influence energy consumption and carbon emissions. I will also discuss our development of machine learning methods for learning representations from complex spatiotemporal data, quantifying uncertainty, and making decisions in dynamic environments with multiple, potentially conflicting objectives. The central message of the talk is that maximising the scientific and societal benefits of AI requires not only computational resources and data, but also the development and selection of machine learning methods that address the specific characteristics of the scientific problem.</p>",
     bio: "",
     venue: "biocenter3",
     registration: "",
