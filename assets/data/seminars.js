@@ -140,7 +140,7 @@ AILIFE.seminars = [
     abstract: "<p>AI has considerable potential to accelerate scientific discovery and address complex sustainability challenges. At the same time, the increasing computational demands of AI raise questions about the environmental sustainability of its development and use. In this talk, I will explore the relationship between machine learning and sustainability from two complementary perspectives, drawing on research conducted in my research group at the University of Helsinki.</p><p>I will present our research on the environmental footprint of training machine learning, demonstrating how methodological choices and computational infrastructure influence energy consumption and carbon emissions. I will also discuss our development of machine learning methods for learning representations from complex spatiotemporal data, quantifying uncertainty, and making decisions in dynamic environments with multiple, potentially conflicting objectives. The central message of the talk is that maximising the scientific and societal benefits of AI requires not only computational resources and data, but also the development and selection of machine learning methods that address the specific characteristics of the scientific problem.</p>",
     bio: "",
     venue: "biocenter3",
-    registration: "",
+    registration: "https://elomake.helsinki.fi/lomakkeet/142589/lomake.html",
     zoom: "",
     recording: "",
     slides: "",
