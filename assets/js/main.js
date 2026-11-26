@@ -285,7 +285,7 @@
   document.querySelectorAll('[data-ailife="zoom-link"]').forEach(el => {
     const z = S.series.zoom;
     if (z) { el.innerHTML = `<a href="${esc(z)}" target="_blank" rel="noopener">${esc(z)}</a>`; }
-    else { el.textContent = "The Zoom link will be posted here before each seminar."; }
+    else { el.textContent = "Register for a seminar to receive its Zoom link."; }
   });
   document.querySelectorAll('[data-ailife="webcal"]').forEach(el => {
     if (location.protocol === "http:" || location.protocol === "https:") {
