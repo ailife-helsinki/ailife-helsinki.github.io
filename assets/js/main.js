@@ -193,14 +193,14 @@
       links.push(`<a class="btn btn-small" href="${googleCalUrl(s)}" target="_blank" rel="noopener">Add to Google Calendar</a>`);
       const z = s.zoom || S.series.zoom; if (z) links.push(`<a class="btn btn-small" href="${esc(z)}" target="_blank" rel="noopener">Zoom</a>`);
     }
-    // The abstract is always shown; the speaker bio stays collapsible.
+    // Abstract and speaker bio are always shown, abstract first.
     const details = (s.abstract ? `
       <div class="abstract abstract-open"><p class="abstract-label">Abstract</p>
         <div class="abstract-text">${s.abstract}</div>
       </div>` : "") + (s.bio ? `
-      <details class="abstract"><summary>About the speaker</summary>
-        <div class="bio-text">${s.bio}</div>
-      </details>` : "");
+      <div class="abstract abstract-open abstract-bio"><p class="abstract-label">About the speaker</p>
+        <div class="abstract-text">${s.bio}</div>
+      </div>` : "");
     return `
       <article class="sem-card${pastCls}${s.status === "cancelled" ? " is-cancelled" : ""}" id="${esc(s.id)}">
         <div class="sem-date" aria-label="${esc(longDate(s))}">

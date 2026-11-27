@@ -734,3 +734,6 @@ body { background: var(--paper-warm); }
 /* Multi-paragraph abstracts */
 .abstract-text p { margin: 0 0 .8em; }
 .abstract-text p:last-child { margin-bottom: 0; }
+
+/* Speaker bio below the abstract: no second divider */
+.abstract-bio { border-top: 0; padding-top: 4px; }
