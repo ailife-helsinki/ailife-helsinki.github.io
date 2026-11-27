@@ -749,3 +749,8 @@ body { background: var(--paper-warm); }
   .hero-stack .hero-about { display: flex; flex-direction: column; }
   .hero-stack .hero-chips { margin-top: auto; margin-bottom: 0; }
 }
+
+/* Hero: nudge the intro text down a little */
+@media (min-width: 901px) {
+  .hero-stack .hero-copy { margin-top: 12px; }
+}
