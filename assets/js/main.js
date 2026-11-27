@@ -123,13 +123,15 @@
         </div>
         <div class="cc-body">
           <p class="next-label">${today ? "Today" : "Next seminar"}<span class="sr-only"> on ${esc(longDate(next))}</span></p>
-          <h2 class="cc-title">${esc(next.title && next.title !== "TBA" ? next.title : "Title to be announced")}</h2>
+          <h2 class="cc-title"><a href="program.html#${esc(next.id)}">${esc(next.title && next.title !== "TBA" ? next.title : "Title to be announced")}</a></h2>
           <div class="cc-speakers">${speakersHtml(next)}</div>
           ${next.notice ? `<p class="notice">${esc(next.notice)}</p>` : ""}
           <p class="cc-venue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>${v.mapUrl ? `<a href="${esc(v.mapUrl)}" target="_blank" rel="noopener">${esc(v.name)}${v.room ? ", " + esc(v.room) : ""}</a>` : esc(v.name)} <span class="hybrid-pill">+ Zoom</span></p>
           <div class="cc-actions">
             ${next.registration ? `<a class="btn btn-primary" href="${esc(next.registration)}" target="_blank" rel="noopener">Register</a>` : ""}
-            ${zoom ? `<a class="btn ${next.registration ? "btn-ghost" : "btn-primary"}" href="${esc(zoom)}" target="_blank" rel="noopener">Join on Zoom</a>` : `<a class="btn ${next.registration ? "btn-ghost" : "btn-primary"}" href="join.html">How to attend</a>`}
+            <a class="btn ${next.registration ? "btn-ghost" : "btn-primary"}" href="program.html#${esc(next.id)}">Details</a>
+            <a class="btn btn-ghost" href="join.html">Attend</a>
+            ${zoom ? `<a class="btn btn-ghost" href="${esc(zoom)}" target="_blank" rel="noopener">Join on Zoom</a>` : ""}
             <a class="btn btn-ghost" href="${googleCalUrl(next)}" target="_blank" rel="noopener">Add to Google Calendar</a>
           </div>
           ${next.status !== "confirmed" ? `<p class="hero-status">${statusBadge(next)}</p>` : ""}
