@@ -754,3 +754,8 @@ body { background: var(--paper-warm); }
 @media (min-width: 901px) {
   .hero-stack .hero-copy { margin-top: 12px; }
 }
+/* Programme: campus label before the venue */
+.badge-campus { background: var(--t-azure-bg); color: var(--t-azure); }
+.badge-campus-meilahti { background: var(--t-antho-bg); color: var(--t-antho); }
+.badge-campus-viikki { background: var(--t-lichen-bg); color: var(--t-lichen); }
+.cc-venue .badge-campus { margin-right: 8px; vertical-align: .1em; }

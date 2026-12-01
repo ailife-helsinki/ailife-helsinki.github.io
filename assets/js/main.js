@@ -81,9 +81,15 @@
       return `<p class="hero-localtime">In your time zone (${esc(viewerTZ)}): ${esc(f.format(toDate(sem, "start")))} – ${esc(new Intl.DateTimeFormat("en-GB", { timeZone: viewerTZ, hour: "2-digit", minute: "2-digit" }).format(toDate(sem, "end")))}</p>`;
     } catch (e) { return ""; }
   }
+  // Campus label (Meilahti / Viikki) shown before the venue on programme cards.
+  function campusBadge(v) {
+    const c = (v.campus || "").replace(/ campus$/i, "");
+    if (!c) return "";
+    return `<span class="badge badge-campus badge-campus-${esc(c.toLowerCase())}">${esc(c)}</span>`;
+  }
   function statusBadge(sem) {
     if (sem.status === "cancelled") return `<span class="badge badge-cancelled">Cancelled</span>`;
-    if (sem.status === "tentative") return `<span class="badge badge-tentative">Date reserved</span>`;
+    if (sem.status === "tentative") return "";
     return `<span class="badge badge-confirmed">Confirmed</span>`;
   }
 
@@ -126,7 +132,7 @@
           <h2 class="cc-title"><a href="program.html#${esc(next.id)}">${esc(next.title && next.title !== "TBA" ? next.title : "Title to be announced")}</a></h2>
           <div class="cc-speakers">${speakersHtml(next)}</div>
           ${next.notice ? `<p class="notice">${esc(next.notice)}</p>` : ""}
-          <p class="cc-venue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>${v.mapUrl ? `<a href="${esc(v.mapUrl)}" target="_blank" rel="noopener">${esc(v.name)}${v.room ? ", " + esc(v.room) : ""}</a>` : esc(v.name)} <span class="hybrid-pill">+ Zoom</span></p>
+          <p class="cc-venue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>${campusBadge(v)}${v.mapUrl ? `<a href="${esc(v.mapUrl)}" target="_blank" rel="noopener">${esc(v.name)}${v.room ? ", " + esc(v.room) : ""}</a>` : esc(v.name)} <span class="hybrid-pill">+ Zoom</span></p>
           <div class="cc-actions">
             ${next.registration ? `<a class="btn btn-primary" href="${esc(next.registration)}" target="_blank" rel="noopener">Register</a>` : ""}
             <a class="btn ${next.registration ? "btn-ghost" : "btn-primary"}" href="program.html#${esc(next.id)}">Details</a>
@@ -134,7 +140,7 @@
             ${zoom ? `<a class="btn btn-ghost" href="${esc(zoom)}" target="_blank" rel="noopener">Join on Zoom</a>` : ""}
             <a class="btn btn-ghost" href="${googleCalUrl(next)}" target="_blank" rel="noopener">Add to Google Calendar</a>
           </div>
-          ${next.status !== "confirmed" ? `<p class="hero-status">${statusBadge(next)}</p>` : ""}
+          ${next.status === "cancelled" ? `<p class="hero-status">${statusBadge(next)}</p>` : ""}
         </div>`;
       } else {
       heroEl.innerHTML = `
@@ -161,7 +167,7 @@
             <a class="btn btn-ghost" href="${googleCalUrl(next)}" target="_blank" rel="noopener">Add to Google Calendar</a>
             <a class="btn btn-ghost" href="ailife.ics" download>Subscribe (.ics)</a>
           </div>
-          ${next.status !== "confirmed" ? `<p class="hero-status">${statusBadge(next)}</p>` : ""}
+          ${next.status === "cancelled" ? `<p class="hero-status">${statusBadge(next)}</p>` : ""}
         </div>${photoCol}`;
       }
     }
@@ -211,8 +217,8 @@
           <span class="sem-date-year">${p.y}</span>
         </div>
         <div class="sem-body">
-          <p class="sem-meta"><span>${esc(p.day)}</span><span>·</span><span>${esc(timeRange(s))}</span><span>·</span><span>${v.mapUrl ? `<a href="${esc(v.mapUrl)}" target="_blank" rel="noopener">${esc(v.name)}</a>` : esc(v.name)}${v.room ? ", " + esc(v.room) : ""}</span><span>·</span><span>hybrid</span> ${s.status !== "confirmed" ? statusBadge(s) : ""}${s.recording ? ` <span class="badge badge-recording">Recording available</span>` : ""}</p>
-          <h3 class="sem-title">${s.title && s.title !== "TBA" ? esc(s.title).replace(": ", ":<br>") : "Title to be announced"}${s.tags && s.tags.length ? `<span class="title-tags">${s.tags.map(tagHtml).join("")}</span>` : ""}</h3>
+          <p class="sem-meta"><span>${esc(p.day)}</span><span>·</span><span>${esc(timeRange(s))}</span><span>·</span>${campusBadge(v)}<span>${v.mapUrl ? `<a href="${esc(v.mapUrl)}" target="_blank" rel="noopener">${esc(v.name)}</a>` : esc(v.name)}${v.room ? ", " + esc(v.room) : ""}</span><span>·</span><span>hybrid</span> ${s.status === "cancelled" ? statusBadge(s) : ""}${s.recording ? ` <span class="badge badge-recording">Recording available</span>` : ""}</p>
+          <h3 class="sem-title">${s.title && s.title !== "TBA" ? (s.title.length > 90 ? esc(s.title).replace(": ", ":<br>") : esc(s.title)) : "Title to be announced"}${s.tags && s.tags.length ? `<span class="title-tags">${s.tags.map(tagHtml).join("")}</span>` : ""}</h3>
           ${s.notice ? `<p class="notice">${esc(s.notice)}</p>` : ""}
           <div class="sem-speakers">${sp}</div>
           ${s.radar ? `<p class="sem-radar"><span class="radar-dot" aria-hidden="true"></span><strong>AiLIFE Radar</strong> ${esc(s.radar)}</p>` : ""}

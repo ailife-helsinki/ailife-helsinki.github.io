@@ -17,7 +17,7 @@
 //   radar       who gave the 10-15 min "AiLIFE Radar" opener, optional
 //   radarItems  the Radar round-up, shown on past.html once filled in, optional:
 //               [{ title: "ESM3 released", url: "https://...", note: "one-line why it matters" }, ...]
-//   venue       key in AILIFE.venues: "biomedicum" (BM1 seminar rooms 1-2), "biomedicum3" (BM1 seminar room 3), "biocenter3" (Biocenter 3, Viikki), "viikki", "online", "tba" (not yet confirmed)
+//   venue       key in AILIFE.venues: "biomedicum" (BM1 seminar rooms 1-2), "biomedicumHall2" (BM1 Lecture Hall 2, "sali 2"), "biomedicum3" (BM1 seminar room 3), "biocenter3" (Biocenter 3, Viikki), "viikki", "online", "tba" (not yet confirmed)
 //   notice      short highlighted message, optional (e.g. "Room changed to Hall 2")
 //   registration  sign-up form URL, optional (shows a "Register" button when set)
 //   zoom        URL string, optional (leave "" until announced)
@@ -51,6 +51,13 @@ AILIFE.venues = {
   biomedicum3: {
     name: "Biomedicum Helsinki 1",
     room: "Seminar room 3",
+    address: "Haartmaninkatu 8, 00290 Helsinki",
+    campus: "Meilahti campus",
+    mapUrl: "https://maps.google.com/?q=Biomedicum+Helsinki+1,+Haartmaninkatu+8,+00290+Helsinki",
+  },
+  biomedicumHall2: {
+    name: "Biomedicum Helsinki 1",
+    room: "Lecture Hall 2",
     address: "Haartmaninkatu 8, 00290 Helsinki",
     campus: "Meilahti campus",
     mapUrl: "https://maps.google.com/?q=Biomedicum+Helsinki+1,+Haartmaninkatu+8,+00290+Helsinki",
@@ -146,10 +153,64 @@ AILIFE.seminars = [
     slides: "",
     tags: [],
   },
-  { id: "2027-01-26", date: "2027-01-26", start: "13:00", end: "14:00", status: "tentative", speakers: [], title: "TBA", venue: "tba", tags: [] },
-  { id: "2027-02-23", date: "2027-02-23", start: "13:00", end: "14:00", status: "tentative", speakers: [], title: "TBA", venue: "tba", tags: [] },
+  {
+    id: "2027-01-26",
+    date: "2027-01-26",
+    start: "13:00",
+    end: "14:00",
+    status: "confirmed",
+    speakers: [
+      { name: "Juha Huiskonen", affiliation: "Institute of Biotechnology, HiLIFE, University of Helsinki", url: "https://researchportal.helsinki.fi/en/persons/juha-huiskonen/", photo: "assets/img/people/juha-huiskonen.jpg" },
+    ],
+    title: "TBA",
+    abstract: "",
+    bio: "",
+    venue: "biocenter3",
+    registration: "",
+    zoom: "",
+    recording: "",
+    slides: "",
+    tags: [],
+  },
+  {
+    id: "2027-02-23",
+    date: "2027-02-23",
+    start: "13:00",
+    end: "14:00",
+    status: "confirmed",
+    speakers: [
+      { name: "Wei Ouyang", affiliation: "KTH Royal Institute of Technology & SciLifeLab", url: "https://aicell.io/authors/wei/", photo: "assets/img/people/wei-ouyang.jpg" },
+    ],
+    title: "TBA",
+    abstract: "",
+    bio: "",
+    venue: "biomedicumHall2",
+    registration: "",
+    zoom: "",
+    recording: "",
+    slides: "",
+    tags: [],
+  },
   { id: "2027-03-23", date: "2027-03-23", start: "13:00", end: "14:00", status: "tentative", speakers: [], title: "TBA", venue: "tba", tags: [] },
-  { id: "2027-04-13", date: "2027-04-13", start: "13:00", end: "14:00", status: "tentative", speakers: [], title: "TBA", venue: "tba", tags: [] },
+  {
+    id: "2027-04-13",
+    date: "2027-04-13",
+    start: "13:00",
+    end: "14:00",
+    status: "confirmed",
+    speakers: [
+      { name: "Nidal Karagic", affiliation: "Institute of Biotechnology, HiLIFE, University of Helsinki", url: "https://www.helsinki.fi/en/hilife-helsinki-institute-life-science/units/institute-biotechnology/breakthrough-discoveries/genomics-and-evolutionary-biology-research-program/adaptive-plasticity-lab", photo: "assets/img/people/nidal-karagic.jpg" },
+    ],
+    title: "TBA",
+    abstract: "",
+    bio: "",
+    venue: "biocenter3",
+    registration: "",
+    zoom: "",
+    recording: "",
+    slides: "",
+    tags: [],
+  },
   { id: "2027-05-11", date: "2027-05-11", start: "13:00", end: "14:00", status: "tentative", speakers: [], title: "TBA", venue: "tba", tags: [] },
   { id: "2027-06-08", date: "2027-06-08", start: "13:00", end: "14:00", status: "tentative", speakers: [], title: "TBA", venue: "tba", tags: [] },
 ];
